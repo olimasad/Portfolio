@@ -11,18 +11,18 @@ import { skills } from "../lib/skills";
 
 const taglineWords = [
   "Full-stack web app developer",
-  "Intern @ Morgan Stanley",
+  "(Co-op) AI Developer @ CGI",
   "5x Hackathon Winner",
 ];
 
 const experience = [
   {
-    detailId: "experience-morgan-stanley",
-    org: "Morgan Stanley",
-    role: "Technologist IST Intern",
-    dates: "2026",
-    badge: "3 mo",
-    blurb: "Technology and innovation work inside the IST organization.",
+    detailId: "experience-cgi",
+    org: "CGI",
+    role: "(Co-op) AI Developer",
+    dates: "2026 – 2027",
+    badge: "Current",
+    blurb: "Building generative AI solutions for clients in CGI's Montreal consulting practice.",
   },
   {
     detailId: "experience-sajo",
@@ -58,7 +58,7 @@ const profile = [
   { detailId: "profile-developer", label: "Developer", meta: "Full-stack & software" },
   { detailId: "profile-founder", label: "Founder", meta: "Projects & coding club" },
   { detailId: "profile-vr-intern", label: "Modeler", meta: "VR intern @ SAJO" },
-  { detailId: "profile-technologist-intern", label: "Technologist", meta: "IST @ Morgan Stanley" },
+  { detailId: "profile-ai-developer", label: "AI Developer", meta: "(Co-op) @ CGI" },
   { detailId: "profile-musician", label: "Musician", meta: "Piano · Guitar · RE:ZONE" },
 ];
 
@@ -117,8 +117,9 @@ export default function HomePage() {
         <section id="about" className="apple-story" data-reveal="bottom">
           <h2 className="apple-story-title">About me</h2>
           <p className="apple-story-lede">
-            Computer science and mathematics student building high-impact software with practical AI
-            integration. I plan, prototype, ship, and keep refining with real feedback.
+            Computer science and mathematics student and (Co-op) AI Developer at CGI, building
+            high-impact software with practical generative AI integration. I plan, prototype, ship,
+            and keep refining with real feedback.
           </p>
           <div className="apple-chip-row">
             <span className="pill">Montreal</span>
