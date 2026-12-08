@@ -65,7 +65,7 @@ export default async function ContactPage({ searchParams }) {
           <section className="bento bento-7" data-reveal="left">
             <h2 className="bento-title">Say Hello</h2>
             <p className="bento-lead">
-              Internships, freelance builds, hackathon teams, or just a question about something on
+              Collaboration, freelance builds, hackathon teams, or just a question about something on
               this site. The fastest way to reach me is email.
             </p>
             <a className="contact-mail" href="mailto:nebula@oliverms.com">
@@ -89,7 +89,7 @@ export default async function ContactPage({ searchParams }) {
             </div>
             <div className="bento-pills">
               <span className="pill">Montreal, Canada</span>
-              <span className="pill">Open to internships</span>
+              <span className="pill">(Co-op) AI Developer @ CGI</span>
               <span className="pill">English · French</span>
             </div>
           </section>
