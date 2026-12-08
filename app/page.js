@@ -25,6 +25,14 @@ const experience = [
     blurb: "Building generative AI solutions for clients in CGI's Montreal consulting practice.",
   },
   {
+    detailId: "experience-morgan-stanley",
+    org: "Morgan Stanley",
+    role: "Technologist IST Intern",
+    dates: "Summer 2026",
+    badge: "3 mo",
+    blurb: "Technology and innovation work inside the IST organization.",
+  },
+  {
     detailId: "experience-sajo",
     org: "SAJO",
     role: "Innovation & Technology Intern",
@@ -59,6 +67,7 @@ const profile = [
   { detailId: "profile-founder", label: "Founder", meta: "Projects & coding club" },
   { detailId: "profile-vr-intern", label: "Modeler", meta: "VR intern @ SAJO" },
   { detailId: "profile-ai-developer", label: "AI Developer", meta: "(Co-op) @ CGI" },
+  { detailId: "profile-technologist-intern", label: "Technologist", meta: "IST intern · Summer 2026" },
   { detailId: "profile-musician", label: "Musician", meta: "Piano · Guitar · RE:ZONE" },
 ];
 

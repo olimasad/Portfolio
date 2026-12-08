@@ -1411,7 +1411,6 @@ a.bento-row:focus-visible .bento-row-main,
 }
 
 .win-card:hover {
-  transform: none;
   border-color: transparent;
   box-shadow:
     -1px -1px 5px var(--neu-light),
@@ -1971,7 +1970,6 @@ footer a:not(.footer-icon-link):not(.footer-cv-link):hover {
 .fact-card:hover,
 .mini-card:hover,
 .experience-card:hover,
-.win-card:hover,
 .skill-group:hover,
 .contact-block:hover {
   transform: none !important;
@@ -2008,16 +2006,17 @@ html[data-theme="dark"] .cursor-blur {
 }
 
 /* Story sections fade up as whole panels — nested tiles/entries stay put so they don't spill */
-.apple-story.reveal,
-.apple-section.reveal,
-.apple-strip.reveal,
-.apple-panel.reveal,
-.apple-skills-shell.reveal,
-.apple-win-list.reveal,
-.apple-compare.reveal,
-.apple-duo.reveal,
-.entry-card.reveal,
-.win-card.reveal {
+/* Offset only before in-view, so .reveal.in-view can settle to rest like project rows */
+.apple-story.reveal:not(.in-view),
+.apple-section.reveal:not(.in-view),
+.apple-strip.reveal:not(.in-view),
+.apple-panel.reveal:not(.in-view),
+.apple-skills-shell.reveal:not(.in-view),
+.apple-win-list.reveal:not(.in-view),
+.apple-compare.reveal:not(.in-view),
+.apple-duo.reveal:not(.in-view),
+.entry-card.reveal:not(.in-view),
+.win-card.reveal:not(.in-view) {
   --reveal-y: 28px;
   --reveal-s: 0.988;
 }
@@ -2036,4 +2035,12 @@ html[data-theme="dark"] .cursor-blur {
     opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Same handoff as project bentos — hover stays pressed clay, no vertical jump */
+.entry-card.reveal-done,
+.win-card.reveal-done,
+.entry-card.reveal.in-view.reveal-done,
+.win-card.reveal.in-view.reveal-done {
+  transform: none !important;
 }

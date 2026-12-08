@@ -1711,13 +1711,11 @@ a.bento-row:hover .bento-row-blurb {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface-soft);
-  transition: transform var(--hover-dur) var(--hover-ease),
-    box-shadow var(--hover-dur) var(--hover-ease),
+  transition: box-shadow var(--hover-dur) var(--hover-ease),
     border-color var(--hover-dur) var(--hover-ease);
 }
 
 .win-card:hover {
-  transform: translate3d(0, -4px, 0);
   border-color: var(--line-strong);
   box-shadow: var(--shadow-card);
 }
